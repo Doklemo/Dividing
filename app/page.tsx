@@ -180,6 +180,7 @@ export default function HomePage() {
           gap: '12px',
           flexWrap: 'wrap',
           position: 'relative',
+          zIndex: 1,
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
